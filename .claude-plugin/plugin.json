@@ -1,0 +1,16 @@
+{
+  "name": "plugin-documentation",
+  "description": "One reader document in one Di\u00e1taxis type: tutorial, how-to, reference, or explanation.",
+  "version": "0.0.1",
+  "author": {
+    "name": "d-mente"
+  },
+  "license": "MIT",
+  "keywords": [
+    "diataxis",
+    "documentation",
+    "tutorial",
+    "reference"
+  ],
+  "repository": "https://github.com/ADRenaline-Suite/plugin-documentation"
+}

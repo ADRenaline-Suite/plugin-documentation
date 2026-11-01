@@ -1,0 +1,16 @@
+{
+  "name": "plugin-documentation",
+  "owner": {
+    "name": "ADRenaline Suite"
+  },
+  "plugins": [
+    {
+      "name": "plugin-documentation",
+      "source": "./",
+      "description": "One reader document in one Di\u00e1taxis type: tutorial, how-to, reference, or explanation."
+    }
+  ],
+  "metadata": {
+    "description": "Marketplace with the Documentation plugin."
+  }
+}
