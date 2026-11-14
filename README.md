@@ -40,6 +40,8 @@ Portable, for any agent that follows [Agent Skills](https://agentskills.io/speci
 
 Cursor and Claude Code: the commands above. In Cursor, `/docs-tutorial`. In Claude Code, `/plugin-documentation:docs-tutorial`.
 
+- One agent, `plugin-documentation`. It follows this plugin's skills and names when to ask another plugin. The method stays in the skill.
+
 Cursor only: rules `output-folder`, `one-type`. Claude Code does not load rules. The same restrictions are in the skills.
 
 ## Install

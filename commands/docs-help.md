@@ -1,6 +1,6 @@
 ---
 name: docs-help
-description: "ADRenaline. Help: catalog of plugin-documentation (skills, rules, commands)."
+description: "ADRenaline. Help: catalog of plugin-documentation (skills, rules, commands, agents)."
 ---
 
 # Help — ADRenaline Documentation
@@ -34,6 +34,10 @@ Keep the section headings, in this order: Plugin, Commands, Skills, Rules, then 
 
 - [**output-folder**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/rules/output-folder.mdc) — Every file goes in `adrenaline/documentation/` (or in `outputDirs["plugin-documentation"]` of `.cursor/adrenaline.json`). The artifact follows the language of the request.
 - [**one-type**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/rules/one-type.mdc) — One document has one Diátaxis type. A runbook is a how-to. Marketing stays out.
+
+## Agents
+
+- [**plugin-documentation**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/agents/plugin-documentation.md) — Use when the request asks for one reader document in one Diátaxis type.
 
 ## Output
 

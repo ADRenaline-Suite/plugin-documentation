@@ -26,7 +26,7 @@ The numbered document goes in the output folder. When the project already keeps 
 
 Every file this skill writes goes in `adrenaline/documentation/`, or in `outputDirs["plugin-documentation"]` when `.cursor/adrenaline.json` gives a valid relative path. If `adrenaline/documentation/` does not exist yet and `documentation/` at the project root already has this plugin's `ORIGIN.json` or `STATUS.md`, keep writing there and say so.
 
-When the person names one project, app, service, or domain, put that subject's file in `<subject>/`. A file about the whole product stays at the output root. `<NNN>` is the next free number in the whole output folder. The `archivo` cell is `<subject>/<file>` when there is a subject (`doc/arch/adr-008-asunto-subcarpeta.md`).
+When the person names one project, app, service, or domain, put that subject's file in `<subject>/`. A file about the whole product stays at the output root. `<NNN>` is the next free number in the whole output folder. The `archivo` cell is `<subject>/<file>` when there is a subject (`adrenaline/software-architect/008-adr-asunto-subcarpeta.md`).
 
 Write `ORIGIN.json` beside `STATUS.md` when the folder is created, and again only if it is missing or a field differs. Fields: `suite` `ADRenaline-Suite`, `plugin` `plugin-documentation`, `repository` `https://github.com/ADRenaline-Suite/plugin-documentation`, `convention` `adr-001`. It is not an `<NNN>` file and it has no row in `STATUS.md`.
 
