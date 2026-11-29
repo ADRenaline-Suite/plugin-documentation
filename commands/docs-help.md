@@ -32,12 +32,22 @@ Keep the section headings, in this order: Plugin, Commands, Skills, Rules, then 
 
 ## Rules
 
-- [**output-folder**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/rules/output-folder.mdc) — Every file goes in `adrenaline/documentation/` (or in `outputDirs["plugin-documentation"]` of `.cursor/adrenaline.json`). The artifact follows the language of the request.
-- [**one-type**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/rules/one-type.mdc) — One document has one Diátaxis type. A runbook is a how-to. Marketing stays out.
+
+- [**output-folder**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/rules/output-folder.mdc) — Agent decides. Every file goes in `adrenaline/documentation/` (or outputDirs["plugin-documentation"] in .cursor/adrenaline.json).
+- [**finish-the-task**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/rules/finish-the-task.mdc) — Agent decides. Finish the task. A missing input is created from the project and the practice. Plugins do not stop each other.
+
+- [**one-type**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/rules/one-type.mdc) — Agent decides. One document has one Diátaxis type. A runbook is a how-to. Marketing stays out.
 
 ## Agents
 
 - [**plugin-documentation**](https://github.com/ADRenaline-Suite/plugin-documentation/blob/main/agents/plugin-documentation.md) — Use when the request asks for one reader document in one Diátaxis type.
+
+## Token budget
+
+- **FIXED-TAX** — This plugin: `0` tokens from `alwaysApply: true` rules (unless noted below). Suite target: under ~1500 tokens/turn across installed plugins. See `adrenaline/software-architect/012-adr-presupuesto-contexto-tokens.md`.
+- Rules listed above are **Agent decides** (`alwaysApply: false`) unless a line says **Always**.
+- **⚠️ HEAVY** — Prefer a dedicated chat for large references or multi-file design/architecture/context refreshes. Do not mix with unrelated implementation.
+- Skills and subagents do not inject their full body every turn; cost appears when they are used.
 
 ## Output
 

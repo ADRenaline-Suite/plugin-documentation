@@ -1,6 +1,6 @@
 ---
 description: One document has one Diátaxis type. A runbook is a how-to. Marketing stays out.
-alwaysApply: true
+alwaysApply: false
 ---
 
 # One type
@@ -10,3 +10,4 @@ Diátaxis has four types: tutorial, how-to, reference, explanation. A document i
 A runbook is a how-to. A getting-started is a tutorial when it teaches, or an explanation when it orients. A README that teaches the first success is a tutorial. An API page that lists operations is a reference and cites `plugin-apis`; it does not redefine the contract.
 
 Do not create a fifth type. Do not write a marketing page. Do not move the project's `docs/` tree.
+

@@ -30,14 +30,14 @@ Si la persona nombra un proyecto, una app, un servicio o un dominio, el archivo 
 
 Escribe `ORIGIN.json` junto a `STATUS.md` al crear la carpeta, y otra vez solo si falta o un campo difiere. Campos: `suite` `ADRenaline-Suite`, `plugin` `plugin-documentation`, `repository` `https://github.com/ADRenaline-Suite/plugin-documentation`, `convention` `adr-001`. No es un archivo `<NNN>` y no tiene fila en `STATUS.md`.
 
-No inventes un dato que la persona no dio. Un título obligatorio sin dato queda como hueco y el archivo sigue `proposed`. "None." llena un título.
+Lee primero el proyecto: código, reglas y archivos accepted. Un dato que la tarea necesita y el proyecto no tiene se escribe en este turno a partir del pedido y de la práctica de este plugin, se anota como supuesto y el trabajo sigue. Un dato de código que no se leyó queda "not observed". Una medición que nadie corrió, una cita que nadie dijo, una base legal que nadie dio y la frase de confirmación de una escritura remota se quedan en blanco. "None." llena un título que no aplica.
 
 ## Done
 
 - [ ] Solo se aplicó la referencia de este command.
 - [ ] La carpeta de salida, la subcarpeta del asunto, `ORIGIN.json` y `STATUS.md` coinciden con las reglas de entrega.
-- [ ] Un dato obligatorio que falta es un hueco. El archivo sigue `proposed`.
+- [ ] Un dato que faltaba se creó a partir del pedido y de la práctica, o se dejó en blanco solo cuando aún no puede existir.
 
 ## Example
 
-Un pedido que nombra la pieza y su fuente escribe un archivo. Un pedido sin esa fuente no escribe nada y nombra el hueco.
+Un pedido que nombra la pieza escribe esa pieza. Un dato que falta se crea en este turno a partir del pedido y de la práctica. La tarea no se deja a medias.
